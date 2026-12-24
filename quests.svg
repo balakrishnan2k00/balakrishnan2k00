@@ -1,0 +1,51 @@
+<svg width="1000" height="250" viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="qBg" x1="0" y1="0" x2="1000" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#100D26" />
+    </linearGradient>
+    <linearGradient id="qBorder" x1="0" y1="0" x2="1000" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#6C47FF" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="992" height="242" rx="18" fill="url(#qBg)" stroke="url(#qBorder)" stroke-width="2" />
+
+  
+  <text x="48" y="46" font-family="ui-monospace, monospace" font-size="13" fill="#00E5FF" font-weight="700" letter-spacing="1.5">
+    [ CURRENT QUESTS ]
+  </text>
+  <line x1="48" y1="60" x2="540" y2="60" stroke="#1E293B" stroke-width="1" />
+
+  <g font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="14" fill="#CBD5E1">
+    <rect x="48" y="80" width="14" height="14" rx="3" stroke="#00E5FF" stroke-width="1.5" />
+    <text x="74" y="92">Master <tspan fill="#F1F5F9" font-weight="600">React.js</tspan> &amp; modern frontend architecture</text>
+
+    <rect x="48" y="114" width="14" height="14" rx="3" stroke="#6C47FF" stroke-width="1.5" />
+    <text x="74" y="126">Scale <tspan fill="#F1F5F9" font-weight="600">GenAI &amp; Python</tspan> for developer automation</text>
+
+    <rect x="48" y="148" width="14" height="14" rx="3" stroke="#00E5FF" stroke-width="1.5" />
+    <text x="74" y="160">Harden cloud-native ops on <tspan fill="#F1F5F9" font-weight="600">Azure &amp; Docker</tspan></text>
+
+    <rect x="48" y="182" width="14" height="14" rx="3" stroke="#6C47FF" stroke-width="1.5" />
+    <text x="74" y="194">Enforce clean code &amp; zero-trust security habits</text>
+  </g>
+
+  
+  <line x1="576" y1="36" x2="576" y2="214" stroke="#1E293B" stroke-width="1.2" />
+
+  
+  <text x="610" y="46" font-family="ui-monospace, monospace" font-size="13" fill="#8B5CF6" font-weight="700" letter-spacing="1.5">
+    [ PARTY INVITATIONS ]
+  </text>
+  <line x1="610" y1="60" x2="952" y2="60" stroke="#1E293B" stroke-width="1" />
+
+  <rect x="610" y="80" width="342" height="58" rx="10" fill="#06222E" stroke="#00E5FF" stroke-opacity="0.5" />
+  <text x="628" y="104" font-family="ui-monospace, monospace" font-size="12" fill="#00E5FF" font-weight="700">GUILD RECRUITMENT: OPEN</text>
+  <text x="628" y="124" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12.5" fill="#CBD5E1">Full-Stack / Backend .NET roles</text>
+
+  <rect x="610" y="152" width="342" height="58" rx="10" fill="#13112B" stroke="#6C47FF" stroke-opacity="0.6" />
+  <text x="628" y="176" font-family="ui-monospace, monospace" font-size="12" fill="#A78BFA" font-weight="700">CO-OP RAIDS &amp; DISPATCH</text>
+  <text x="628" y="196" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="12.5" fill="#CBD5E1">Collaborations &amp; side projects via Email / LinkedIn</text>
+</svg>
