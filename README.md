@@ -3,14 +3,8 @@
 <!-- 1. Hero System Card -->
 <img src="./hero.svg" width="100%" alt="Balakrishnan - Solo Leveling System Hero Card" />
 
-<br/>
-
-<!-- Cute Chibi Hunter Avatar Strip -->
-<a href="https://github.com/balakrishnan2k00">
-  <img src="./chibi-hunter.png" width="140" alt="Solo Leveling cute chibi hunter avatar" />
-</a>
-
-<br/>
+<!-- Cute Chibi Runner (SMIL animated, transparent background) -->
+<img src="./chibi-run.svg" width="100%" alt="Cute Chibi Shadow Hunter Running" />
 
 <!-- Clickable Social & Contact Links -->
 <a href="mailto:balakrishnan2k00@gmail.com">
@@ -41,13 +35,13 @@
 <table align="center" width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr>
     <td align="center" width="55%">
-      <img 
+      <img
         src="https://user-images.githubusercontent.com/89845641/218791674-c52db856-24d2-429f-8867-170c365730d1.svg"
         width="100%"
       />
     </td>
     <td align="center" width="45%">
-      <img 
+      <img
         src="https://github-readme-stats.vercel.app/api?username=balakrishnan2k00&show_icons=true&bg_color=090D16&title_color=00E5FF&text_color=E2E8F0&icon_color=6C47FF&border_color=00E5FF"
         width="100%"
       />
@@ -62,6 +56,12 @@
 
 <br/>
 
-<p><code>[ SYSTEM ]</code> <em>If this profile earned your respect, leave a star and join the party.</em></p>
+<!-- 5. Animated Fun Fact / Passive Buff Card -->
+<img src="./funfact.svg" width="100%" alt="Fun fact: Sometimes I think I could crack jokes, sometimes they even land" />
+
+<br/>
+
+<!-- 6. Stylish Footer Card with Star Emoji -->
+<img src="./footer.svg" width="100%" alt="SYSTEM - Drop a star and join the Shadow Party" />
 
 </div>
