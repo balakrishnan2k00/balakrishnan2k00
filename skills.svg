@@ -1,0 +1,77 @@
+<svg width="1000" height="334" viewBox="0 0 1000 334" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sBg" x1="0" y1="0" x2="1000" y2="334" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0B1324" />
+      <stop offset="100%" stop-color="#110E2A" />
+    </linearGradient>
+    <linearGradient id="sBorder" x1="0" y1="0" x2="1000" y2="334" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6C47FF" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="992" height="326" rx="18" fill="url(#sBg)" stroke="url(#sBorder)" stroke-width="2" />
+
+  <text x="48" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#00E5FF" font-weight="700" letter-spacing="1.5">
+    [ ACTIVE SKILLS &amp; EQUIPPED ARSENAL ]
+  </text>
+  <circle cx="940" cy="43" r="5" fill="#00E5FF">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite" />
+  </circle>
+  <line x1="48" y1="64" x2="952" y2="64" stroke="#1E293B" stroke-width="1" />
+
+  <rect x="48" y="84" width="436" height="68" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2" />
+  <rect x="64" y="102" width="4" height="32" rx="2" fill="#00E5FF">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite" />
+  </rect>
+  <text x="82" y="112" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" fill="#F1F5F9" font-weight="700">Full-Stack Modernization</text>
+  <text x="82" y="134" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">React.js · C# · .NET 8 / .NET Core · SQL Server</text>
+
+  <rect x="516" y="84" width="436" height="68" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2" />
+  <rect x="532" y="102" width="4" height="32" rx="2" fill="#6C47FF">
+    <animate attributeName="opacity" values="1;0.5;1" dur="2.8s" repeatCount="indefinite" />
+  </rect>
+  <text x="550" y="112" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" fill="#F1F5F9" font-weight="700">API &amp; Data Weaving</text>
+  <text x="550" y="134" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">RESTful APIs · EF Core · Dapper · ADO.NET · LINQ</text>
+
+  <rect x="48" y="168" width="436" height="68" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2" />
+  <rect x="64" y="186" width="4" height="32" rx="2" fill="#6C47FF">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3.1s" repeatCount="indefinite" />
+  </rect>
+  <text x="82" y="196" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" fill="#F1F5F9" font-weight="700">T-SQL &amp; Shadow Automation</text>
+  <text x="82" y="218" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">Stored Procs · Ingestion Pipelines · Python &amp; .NET</text>
+
+  <rect x="516" y="168" width="436" height="68" rx="10" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2" />
+  <rect x="532" y="186" width="4" height="32" rx="2" fill="#00E5FF">
+    <animate attributeName="opacity" values="1;0.6;1" dur="3.1s" repeatCount="indefinite" />
+  </rect>
+  <text x="550" y="196" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="15" fill="#F1F5F9" font-weight="700">Ward &amp; CI/CD Gates</text>
+  <text x="550" y="218" font-family="ui-monospace, monospace" font-size="11.5" fill="#94A3B8">SAST · DAST · SCA · Azure · Docker · Git</text>
+
+  <text x="48" y="266" font-family="ui-monospace, monospace" font-size="11" fill="#64748B" letter-spacing="1.2">RUNES EQUIPPED:</text>
+
+  <g font-family="ui-monospace, monospace" font-size="11" font-weight="600">
+    <rect x="48" y="278" width="58" height="26" rx="5" fill="#081426" stroke="#00E5FF" stroke-opacity="0.55" />
+    <text x="77" y="295" text-anchor="middle" fill="#00E5FF">C#</text>
+    <rect x="116" y="278" width="76" height="26" rx="5" fill="#081426" stroke="#6C47FF" stroke-opacity="0.75" />
+    <text x="154" y="295" text-anchor="middle" fill="#A78BFA">.NET 8</text>
+    <rect x="202" y="278" width="78" height="26" rx="5" fill="#081426" stroke="#00E5FF" stroke-opacity="0.55" />
+    <text x="241" y="295" text-anchor="middle" fill="#00E5FF">React</text>
+    <rect x="290" y="278" width="102" height="26" rx="5" fill="#081426" stroke="#00E5FF" stroke-opacity="0.55" />
+    <text x="341" y="295" text-anchor="middle" fill="#E2E8F0">JavaScript</text>
+    <rect x="402" y="278" width="78" height="26" rx="5" fill="#081426" stroke="#00E5FF" stroke-opacity="0.55" />
+    <text x="441" y="295" text-anchor="middle" fill="#00E5FF">Python</text>
+    <rect x="490" y="278" width="108" height="26" rx="5" fill="#081426" stroke="#6C47FF" stroke-opacity="0.75" />
+    <text x="544" y="295" text-anchor="middle" fill="#A78BFA">SQL Server</text>
+    <rect x="608" y="278" width="74" height="26" rx="5" fill="#081426" stroke="#00E5FF" stroke-opacity="0.55" />
+    <text x="645" y="295" text-anchor="middle" fill="#00E5FF">Azure</text>
+    <rect x="692" y="278" width="80" height="26" rx="5" fill="#081426" stroke="#00E5FF" stroke-opacity="0.55" />
+    <text x="732" y="295" text-anchor="middle" fill="#E2E8F0">Docker</text>
+    <rect x="782" y="278" width="72" height="26" rx="5" fill="#081426" stroke="#00E5FF" stroke-opacity="0.55" />
+    <text x="818" y="295" text-anchor="middle" fill="#00E5FF">HTML5</text>
+    <rect x="864" y="278" width="88" height="26" rx="5" fill="#081426" stroke="#6C47FF" stroke-opacity="0.75" />
+    <text x="908" y="295" text-anchor="middle" fill="#A78BFA">Git / CI</text>
+  </g>
+</svg>

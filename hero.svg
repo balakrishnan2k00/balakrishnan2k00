@@ -1,0 +1,156 @@
+<svg width="1000" height="400" viewBox="0 0 1000 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1000" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0B1324" />
+      <stop offset="100%" stop-color="#130E2E" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1000" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#6C47FF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF" />
+      <stop offset="65%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0" />
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="4" y="4" width="992" height="392" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="4" y="4" width="992" height="392" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2" />
+
+    
+    <rect x="4" y="-80" width="992" height="72" fill="url(#scanGrad)">
+      <animate attributeName="y" values="-80; 420; -80" dur="7s" repeatCount="indefinite" />
+    </rect>
+
+    
+    <g stroke="#00E5FF" stroke-opacity="0.045" stroke-width="1">
+      <line x1="0" y1="80" x2="1000" y2="80" />
+      <line x1="0" y1="160" x2="1000" y2="160" />
+      <line x1="0" y1="240" x2="1000" y2="240" />
+      <line x1="0" y1="320" x2="1000" y2="320" />
+      <line x1="565" y1="0" x2="565" y2="400" />
+    </g>
+
+    
+    <circle cx="590" cy="340" r="2.5" fill="#00E5FF" filter="url(#softGlow)">
+      <animate attributeName="cy" values="350; 60; 350" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.1; 0.85; 0.1" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="955" cy="120" r="2" fill="#8B5CF6" filter="url(#softGlow)">
+      <animate attributeName="cy" values="360; 40; 360" dur="10s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.15; 0.8; 0.15" dur="10s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <text x="52" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#00E5FF" font-weight="600">
+    system@monarch:~$ <tspan fill="#94A3B8">summon --profile balakrishnan2k00</tspan>
+    <tspan fill="#00E5FF">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" /> _
+    </tspan>
+  </text>
+
+  <text x="52" y="102" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="22" fill="#E2E8F0" font-weight="500">Hi, I'm</text>
+  <text x="52" y="156" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="54" fill="url(#nameGrad)" font-weight="800" letter-spacing="-0.5">Balakrishnan</text>
+
+  
+  <rect x="52" y="170" width="120" height="3" rx="1.5" fill="#00E5FF">
+    <animate attributeName="width" values="90;155;90" dur="3.6s" repeatCount="indefinite" />
+  </rect>
+  <rect x="216" y="170" width="52" height="3" rx="1.5" fill="#6C47FF" />
+
+  <text x="52" y="206" font-family="ui-monospace, monospace" font-size="15" fill="#F1F5F9" font-weight="600">
+    Full-Stack .NET Developer · Azure &amp; React
+  </text>
+  <text x="52" y="238" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="14" fill="#94A3B8">
+    Modernizing legacy ASP.NET raids into React &amp; .NET Core.
+  </text>
+  <text x="52" y="258" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="14" fill="#94A3B8">
+    Automating pipelines with SQL Server, Python &amp; GenAI.
+  </text>
+
+  
+  <rect x="52" y="280" width="104" height="54" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+  <text x="68" y="305" font-family="-apple-system, sans-serif" font-size="19" fill="#00E5FF" font-weight="700">4+</text>
+  <text x="68" y="323" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8" letter-spacing="0.8">YRS .NET</text>
+
+  <rect x="168" y="280" width="114" height="54" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+  <text x="184" y="305" font-family="-apple-system, sans-serif" font-size="19" fill="#8B5CF6" font-weight="700">S-RANK</text>
+  <text x="184" y="323" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8" letter-spacing="0.8">BACKEND</text>
+
+  <rect x="294" y="280" width="108" height="54" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2" />
+  <text x="310" y="305" font-family="-apple-system, sans-serif" font-size="19" fill="#00E5FF" font-weight="700">AZURE</text>
+  <text x="310" y="323" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8" letter-spacing="0.8">CLOUD/CI</text>
+
+  <rect x="414" y="280" width="132" height="54" rx="8" fill="#06222E" stroke="#00E5FF" stroke-width="1.2" stroke-opacity="0.75">
+    <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite" />
+  </rect>
+  <circle cx="433" cy="307" r="4.5" fill="#00E5FF" filter="url(#softGlow)">
+    <animate attributeName="r" values="3.5;5.5;3.5" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="446" y="304" font-family="ui-monospace, monospace" font-size="11" fill="#00E5FF" font-weight="700">STATUS: OPEN</text>
+  <text x="446" y="321" font-family="ui-monospace, monospace" font-size="10" fill="#CBD5E1">TO NEW RAIDS</text>
+
+  <text x="52" y="368" font-family="ui-monospace, monospace" font-size="11.5" fill="#64748B">
+    MOTTO &gt; <tspan fill="#00E5FF">"I don't wait for quests. I build the system."</tspan>
+  </text>
+
+  
+  <g stroke="#00E5FF" stroke-width="2.5" stroke-linecap="round">
+    <path d="M608 74 L608 50 L632 50" />
+    <path d="M924 50 L948 50 L948 74" />
+    <path d="M608 322 L608 346 L632 346" />
+    <path d="M924 346 L948 346 L948 322" />
+  </g>
+
+  <rect x="628" y="72" width="300" height="254" rx="12" fill="#081020" fill-opacity="0.94" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="1.5" />
+  <rect x="628" y="72" width="300" height="36" rx="12" fill="#0D1E3A" />
+  <rect x="628" y="94" width="300" height="14" fill="#0D1E3A" />
+  <line x1="628" y1="108" x2="928" y2="108" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1" />
+  <text x="778" y="95" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#00E5FF" font-weight="700" letter-spacing="1.5">[ SYSTEM STATUS ]</text>
+
+  <text x="648" y="134" font-family="ui-monospace, monospace" font-size="11.5" fill="#64748B">CLASS:</text>
+  <text x="908" y="134" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#F1F5F9" font-weight="600">Shadow .NET Architect</text>
+
+  <text x="648" y="158" font-family="ui-monospace, monospace" font-size="11.5" fill="#64748B">TITLE:</text>
+  <text x="908" y="158" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#A78BFA" font-weight="600">Legacy-Slayer</text>
+
+  
+  <text x="648" y="186" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">HP (UPTIME)</text>
+  <rect x="648" y="193" width="260" height="7" rx="3.5" fill="#1E293B" />
+  <rect x="648" y="193" width="250" height="7" rx="3.5" fill="#00E5FF">
+    <animate attributeName="width" values="236;260;236" dur="3.2s" repeatCount="indefinite" />
+  </rect>
+
+  <text x="648" y="216" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">MP (CURIOSITY)</text>
+  <rect x="648" y="223" width="260" height="7" rx="3.5" fill="#1E293B" />
+  <rect x="648" y="223" width="260" height="7" rx="3.5" fill="#6C47FF">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="2.5s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <rect x="646" y="242" width="264" height="68" rx="8" fill="#11162F" stroke="#6C47FF" stroke-opacity="0.65" stroke-width="1" />
+  <text x="658" y="260" font-family="ui-monospace, monospace" font-size="10" fill="#00E5FF" font-weight="700" letter-spacing="0.8">PASSIVE BUFF // WIT ROLL</text>
+  <text x="658" y="279" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" fill="#E2E8F0">Cracks jokes on command…</text>
+  <text x="658" y="297" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, sans-serif" font-size="11.5" fill="#A78BFA">some actually crit 😄</text>
+
+  <text x="632" y="368" font-family="ui-monospace, monospace" font-size="10" fill="#475569" letter-spacing="1">ID: BALAKRISHNAN2K00</text>
+  <text x="924" y="368" text-anchor="end" font-family="ui-monospace, monospace" font-size="10" fill="#00E5FF" letter-spacing="1">ARISE · ONLINE</text>
+</svg>
