@@ -3,26 +3,25 @@
 <!-- 1. Hero System Card -->
 <img src="./hero.svg" width="100%" alt="Balakrishnan - Solo Leveling System Hero Card" />
 
-<!-- Cute Chibi Runner (SMIL animated, transparent background) -->
-<img src="./chibi-run.svg" width="100%" alt="Cute Chibi Shadow Hunter Running" />
+<br/><br/>
 
-<!-- Clickable Social & Contact Links -->
+<!-- Clickable Social & Contact Links (Color-Coded with Dark HUD Label) -->
 <a href="mailto:balakrishnan2k00@gmail.com">
-  <img src="https://img.shields.io/badge/COMM_LINK-Email-090D16?style=for-the-badge&logo=gmail&logoColor=00E5FF" />
+  <img src="https://img.shields.io/badge/COMM_LINK-Email-00E5FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=090D16" alt="Email" />
 </a>
 <a href="https://www.linkedin.com/in/balakrishnan2k/" target="_blank">
-  <img src="https://img.shields.io/badge/GUILD-LinkedIn-090D16?style=for-the-badge&logo=linkedin&logoColor=00E5FF" />
+  <img src="https://img.shields.io/badge/GUILD-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=090D16" alt="LinkedIn" />
 </a>
 <a href="https://twitter.com/balakrishn2k" target="_blank">
-  <img src="https://img.shields.io/badge/TRANSMIT-Twitter-090D16?style=for-the-badge&logo=twitter&logoColor=00E5FF" />
+  <img src="https://img.shields.io/badge/TRANSMIT-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=090D16" alt="Twitter" />
 </a>
 <a href="https://www.instagram.com/balakrishn2k/" target="_blank">
-  <img src="https://img.shields.io/badge/ECHO-Instagram-090D16?style=for-the-badge&logo=instagram&logoColor=00E5FF" />
+  <img src="https://img.shields.io/badge/ECHO-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=090D16" alt="Instagram" />
 </a>
 <a href="https://telegram.me/balakrishn2k" target="_blank">
-  <img src="https://img.shields.io/badge/PING-Telegram-090D16?style=for-the-badge&logo=telegram&logoColor=00E5FF" />
+  <img src="https://img.shields.io/badge/PING-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=090D16" alt="Telegram" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=balakrishnan2k00&label=HUNTER+SCANS&color=00E5FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=balakrishnan2k00&label=HUNTER+SCANS&color=6C47FF&style=for-the-badge&labelColor=090D16" alt="Profile Views" />
 
 <br/><br/>
 
