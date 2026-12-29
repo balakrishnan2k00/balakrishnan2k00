@@ -37,18 +37,19 @@
       <img
         src="https://user-images.githubusercontent.com/89845641/218791674-c52db856-24d2-429f-8867-170c365730d1.svg"
         width="100%"
+        alt="GitHub Contribution Graph"
       />
     </td>
     <td align="center" width="45%">
       <img
-        src="https://github-readme-stats.vercel.app/api?username=balakrishnan2k00&show_icons=true&bg_color=090D16&title_color=00E5FF&text_color=E2E8F0&icon_color=6C47FF&border_color=00E5FF"
+        src="https://github-stats-extended.vercel.app/api?username=balakrishnan2k00&show_icons=true&bg_color=090D16&title_color=00E5FF&text_color=E2E8F0&icon_color=6C47FF&border_color=00E5FF"
         width="100%"
+        alt="GitHub Statistics"
       />
     </td>
   </tr>
 </table>
 
-<br/>
 
 <!-- 4. Current Quests & Party Invitations Card -->
 <img src="./quests.svg" width="100%" alt="Current Quests and Party Invitations" />
